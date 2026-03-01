@@ -1,0 +1,65 @@
+﻿.hero-track {
+  position: relative;
+  height: 255vh;
+}
+
+.hero {
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+  display: grid;
+  align-items: center;
+  padding: clamp(1rem, 3vw, 2.2rem);
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  z-index: 0;
+  background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.2) 30%, rgba(201, 168, 76, 0.2) 70%, transparent);
+}
+
+.hero::before {
+  top: 19%;
+}
+
+.hero::after {
+  bottom: 21%;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 62rem;
+}
+
+.visual-wrap {
+  position: absolute;
+  left: 0;
+  bottom: clamp(2rem, 7vh, 5rem);
+  width: min(56vw, 46rem);
+  z-index: 1;
+  pointer-events: none;
+  will-change: transform;
+  filter: drop-shadow(0 24px 34px rgba(0, 0, 0, 0.36));
+}
+
+.content {
+  min-height: 0;
+  padding: clamp(1rem, 2.2vw, 1.8rem) clamp(2rem, 4vw, 3rem) clamp(2rem, 4vw, 3rem);
+}
+
+.content__inner {
+  max-width: 52rem;
+  margin: 0 auto;
+  background: rgba(201, 168, 76, 0.05);
+  border: 1px solid var(--stroke);
+  border-radius: 0.45rem;
+  padding: clamp(1rem, 3vw, 2rem);
+}

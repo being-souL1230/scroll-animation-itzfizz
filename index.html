@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Scroll Animation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/content.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <main>
+    <section class="hero-track" id="hero-track">
+      <section class="hero" id="hero">
+        <div class="hero__bg-glow hero__bg-glow--one" aria-hidden="true"></div>
+        <div class="hero__bg-glow hero__bg-glow--two" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title" aria-label="WELCOME ITZFIZZ">
+            <span class="title-char">W</span>
+            <span class="title-char">E</span>
+            <span class="title-char">L</span>
+            <span class="title-char">C</span>
+            <span class="title-char">O</span>
+            <span class="title-char">M</span>
+            <span class="title-char">E</span>
+            <span class="title-gap" aria-hidden="true">&nbsp;</span>
+            <span class="title-char">I</span>
+            <span class="title-char">T</span>
+            <span class="title-char">Z</span>
+            <span class="title-char">F</span>
+            <span class="title-char">I</span>
+            <span class="title-char">Z</span>
+            <span class="title-char">Z</span>
+          </h1>
+
+          <ul class="stats" id="stats-list">
+            <li class="stat-card">
+              <p class="stat-value">92%</p>
+              <p class="stat-label">Scroll Completion</p>
+            </li>
+            <li class="stat-card">
+              <p class="stat-value">48%</p>
+              <p class="stat-label">Engagement Lift</p>
+            </li>
+            <li class="stat-card">
+              <p class="stat-value">67%</p>
+              <p class="stat-label">Motion Recall</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="visual-wrap" id="visual-wrap" aria-hidden="true">
+          <div class="car-visual" id="car-visual">
+            <div class="car-shadow"></div>
+            <img class="car-image" src="./car.png" alt="Classic convertible car" />
+            <div class="road-line road-line--one"></div>
+            <div class="road-line road-line--two"></div>
+            <div class="road-line road-line--three"></div>
+          </div>
+        </div>
+
+        <div class="scroll-hint">Scroll to animate</div>
+      </section>
+    </section>
+
+    <section class="content">
+      <div class="content__inner">
+        <h2>Scroll Area</h2>
+        <p>This section exists to drive scroll progress and showcase smooth interpolation-based motion in the hero.</p>
+        <p>Use your mouse wheel or trackpad and observe how the visual tracks page progress with easing, not abrupt jumps.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="./js/helpers.js"></script>
+  <script defer src="./js/state.js"></script>
+  <script defer src="./js/dom.js"></script>
+  <script defer src="./js/animations.js"></script>
+  <script defer src="./js/main.js"></script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,32 @@
+﻿@media (max-width: 900px) {
+  .hero-track {
+    height: auto;
+  }
+
+  .hero {
+    position: relative;
+    align-items: start;
+    padding-top: 3.5rem;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+    max-width: 18rem;
+  }
+
+  .visual-wrap {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: min(95vw, 34rem);
+    margin-top: 1.4rem;
+  }
+
+  .car-visual {
+    height: min(52vw, 16rem);
+  }
+
+  .scroll-hint {
+    bottom: 0.7rem;
+  }
+}

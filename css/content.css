@@ -1,0 +1,13 @@
+﻿.content h2 {
+  margin-top: 0;
+  color: var(--gold-soft);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 300;
+}
+
+.content p {
+  color: var(--text-muted);
+  line-height: 1.65;
+  letter-spacing: 0.03em;
+}
